@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:57:13.598Z",
+  "generatedAt": "2026-12-01T10:43:08.628Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -1358,7 +1358,7 @@
       "idMatch": "104113",
       "jornada": 7,
       "fecha": "2026-12-12",
-      "hora": "12:00",
+      "hora": "10:30",
       "local": {
         "id": "17080",
         "nombre": "REHABILITACIONES BILCONVER XXI",
