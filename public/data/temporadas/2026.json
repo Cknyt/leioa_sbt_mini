@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:43:08.628Z",
+  "generatedAt": "2026-12-07T21:44:15.920Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -376,8 +376,8 @@
         "idMatch": "104111",
         "jornada": 7,
         "fecha": "2026-12-12",
-        "hora": "11:00",
-        "convocatoria": "10:15",
+        "hora": "13:15",
+        "convocatoria": "12:30",
         "horaPendiente": false,
         "franja": "M",
         "local": true,
@@ -399,19 +399,32 @@
           }
         },
         "pista": {
-          "id": "138",
-          "nombre": "POL.KANDELAZUBIETA",
-          "direccion": "KANDELAZUBIETA KALEA, S/N",
+          "id": "419",
+          "nombre": "C.P. SAN BARTOLOME",
+          "direccion": "SAN BARTOLOME, 4",
           "codigoPostal": "48940",
           "localidad": "Leioa",
-          "lat": 43.32383,
-          "lng": -2.98428,
+          "lat": null,
+          "lng": null,
           "aparcamiento": null,
           "notas": null,
           "foto": null
         },
         "marcador": null,
-        "cambios": []
+        "cambios": [
+          {
+            "campo": "hora",
+            "antes": "11:00",
+            "ahora": "13:15",
+            "detectado": "2026-12-07T21:44:15.920Z"
+          },
+          {
+            "campo": "pista",
+            "antes": "POL.KANDELAZUBIETA",
+            "ahora": "C.P. SAN BARTOLOME",
+            "detectado": "2026-12-07T21:44:15.920Z"
+          }
+        ]
       }
     },
     {
@@ -1324,7 +1337,7 @@
       "idMatch": "104111",
       "jornada": 7,
       "fecha": "2026-12-12",
-      "hora": "11:00",
+      "hora": "13:15",
       "local": {
         "id": "17087",
         "nombre": "Leioa SBT",
