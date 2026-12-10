@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:44:15.920Z",
+  "generatedAt": "2026-12-10T09:24:46.998Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -12,7 +12,7 @@
     "categoria": "MINIBASKET MASCULINO-A-",
     "temporada": "2026"
   },
-  "jornadaActual": 6,
+  "jornadaActual": 7,
   "totalJornadas": 18,
   "jornadas": [
     {
@@ -1388,7 +1388,7 @@
       "idMatch": "104114",
       "jornada": 7,
       "fecha": "2026-12-12",
-      "hora": "11:00",
+      "hora": "13:00",
       "local": {
         "id": "17081",
         "nombre": "Ibaizabal Berdea",
