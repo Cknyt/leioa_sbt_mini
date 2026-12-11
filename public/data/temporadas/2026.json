@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:24:46.998Z",
+  "generatedAt": "2026-12-11T20:42:58.124Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -1473,7 +1473,7 @@
       "idMatch": "104119",
       "jornada": 9,
       "fecha": "2027-01-09",
-      "hora": null,
+      "hora": "11:00",
       "local": {
         "id": "17079",
         "nombre": "BERRIO - OTXOA 15",
