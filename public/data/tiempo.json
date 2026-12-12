@@ -1,4 +1,15 @@
 {
-  "generatedAt": "2026-12-07T21:44:16.094Z",
-  "partidos": {}
+  "generatedAt": "2026-12-12T23:14:55.117Z",
+  "partidos": {
+    "104118": {
+      "fecha": "2026-12-19",
+      "horaReferencia": "17:00",
+      "aproximada": true,
+      "temperatura": 14,
+      "probLluvia": 52,
+      "viento": 16,
+      "descripcion": "Chubascos",
+      "icono": "🌦️"
+    }
+  }
 }
