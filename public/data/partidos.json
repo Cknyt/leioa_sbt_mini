@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:42:58.124Z",
+  "generatedAt": "2026-12-12T10:58:17.620Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -1382,7 +1382,10 @@
         "nombre": "SANTURTZI MINI MORADO MASC",
         "escudo": "img/escudos/17083.png"
       },
-      "marcador": null
+      "marcador": {
+        "local": 78,
+        "visitante": 47
+      }
     },
     {
       "idMatch": "104114",
@@ -2197,9 +2200,24 @@
       "escudo": "img/escudos/17084.jpg"
     },
     {
+      "id": "17080",
+      "nombre": "REHABILITACIONES BILCONVER XXI",
+      "posicion": 4,
+      "jugados": 6,
+      "ganados": 3,
+      "perdidos": 3,
+      "empatados": 0,
+      "puntosFavor": 385,
+      "puntosContra": 415,
+      "puntos": 9,
+      "noPresentados": 0,
+      "esNuestro": false,
+      "escudo": "img/escudos/17080.jpg"
+    },
+    {
       "id": "17079",
       "nombre": "BERRIO - OTXOA 15",
-      "posicion": 4,
+      "posicion": 5,
       "jugados": 5,
       "ganados": 3,
       "perdidos": 2,
@@ -2214,7 +2232,7 @@
     {
       "id": "17085",
       "nombre": "LA SALLE 2016",
-      "posicion": 5,
+      "posicion": 6,
       "jugados": 5,
       "ganados": 2,
       "perdidos": 3,
@@ -2229,7 +2247,7 @@
     {
       "id": "17086",
       "nombre": "LA SALLE 2015",
-      "posicion": 6,
+      "posicion": 7,
       "jugados": 6,
       "ganados": 1,
       "perdidos": 5,
@@ -2240,21 +2258,6 @@
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17086.png"
-    },
-    {
-      "id": "17080",
-      "nombre": "REHABILITACIONES BILCONVER XXI",
-      "posicion": 7,
-      "jugados": 5,
-      "ganados": 2,
-      "perdidos": 3,
-      "empatados": 0,
-      "puntosFavor": 307,
-      "puntosContra": 368,
-      "puntos": 7,
-      "noPresentados": 0,
-      "esNuestro": false,
-      "escudo": "img/escudos/17080.jpg"
     },
     {
       "id": "17081",
@@ -2275,13 +2278,13 @@
       "id": "17083",
       "nombre": "SANTURTZI MINI MORADO MASC",
       "posicion": 9,
-      "jugados": 5,
+      "jugados": 6,
       "ganados": 0,
-      "perdidos": 5,
+      "perdidos": 6,
       "empatados": 0,
-      "puntosFavor": 228,
-      "puntosContra": 358,
-      "puntos": 5,
+      "puntosFavor": 275,
+      "puntosContra": 436,
+      "puntos": 6,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17083.png"
