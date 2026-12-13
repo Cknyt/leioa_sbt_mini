@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T17:25:28.181Z",
+  "generatedAt": "2026-12-13T22:58:20.383Z",
   "partidos": {
     "104118": {
       "fecha": "2026-12-19",
       "horaReferencia": "17:00",
       "aproximada": true,
-      "temperatura": 15,
+      "temperatura": 12,
       "probLluvia": 72,
-      "viento": 22,
-      "descripcion": "Llovizna",
-      "icono": "🌦️"
+      "viento": 15,
+      "descripcion": "Poco nuboso",
+      "icono": "🌤️"
     }
   }
 }
