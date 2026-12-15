@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:14:54.603Z",
+  "generatedAt": "2026-12-15T04:56:21.834Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -438,10 +438,10 @@
         "idMatch": "104118",
         "jornada": 8,
         "fecha": "2026-12-19",
-        "hora": null,
-        "convocatoria": null,
-        "horaPendiente": true,
-        "franja": "T",
+        "hora": "11:00",
+        "convocatoria": "10:15",
+        "horaPendiente": false,
+        "franja": "M",
         "local": false,
         "rival": {
           "id": "17086",
@@ -473,7 +473,14 @@
           "foto": null
         },
         "marcador": null,
-        "cambios": []
+        "cambios": [
+          {
+            "campo": "hora",
+            "antes": null,
+            "ahora": "11:00",
+            "detectado": "2026-12-15T04:56:21.834Z"
+          }
+        ]
       }
     },
     {
@@ -1420,7 +1427,7 @@
       "idMatch": "104115",
       "jornada": 8,
       "fecha": "2026-12-19",
-      "hora": "11:30",
+      "hora": "09:30",
       "local": {
         "id": "17083",
         "nombre": "SANTURTZI MINI MORADO MASC",
@@ -1437,7 +1444,7 @@
       "idMatch": "104116",
       "jornada": 8,
       "fecha": "2026-12-19",
-      "hora": null,
+      "hora": "11:30",
       "local": {
         "id": "17084",
         "nombre": "TABIRAKO 2015 M",
@@ -1454,7 +1461,7 @@
       "idMatch": "104117",
       "jornada": 8,
       "fecha": "2026-12-19",
-      "hora": null,
+      "hora": "09:00",
       "local": {
         "id": "17085",
         "nombre": "LA SALLE 2016",
@@ -1471,7 +1478,7 @@
       "idMatch": "104118",
       "jornada": 8,
       "fecha": "2026-12-19",
-      "hora": null,
+      "hora": "11:00",
       "local": {
         "id": "17086",
         "nombre": "LA SALLE 2015",
