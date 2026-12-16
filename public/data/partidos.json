@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:56:21.834Z",
+  "generatedAt": "2026-12-16T01:01:35.328Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -1512,7 +1512,7 @@
       "idMatch": "104120",
       "jornada": 9,
       "fecha": "2027-01-09",
-      "hora": "10:20",
+      "hora": "09:30",
       "local": {
         "id": "17080",
         "nombre": "REHABILITACIONES BILCONVER XXI",
@@ -1597,7 +1597,7 @@
       "idMatch": "104125",
       "jornada": 10,
       "fecha": "2027-01-16",
-      "hora": "10:20",
+      "hora": "10:30",
       "local": {
         "id": "17080",
         "nombre": "REHABILITACIONES BILCONVER XXI",
