@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:14:27.352Z",
+  "generatedAt": "2026-12-19T13:25:38.364Z",
   "equipo": {
     "id": "17087",
     "nombre": "Leioa SBT",
@@ -472,7 +472,10 @@
           "notas": null,
           "foto": null
         },
-        "marcador": null,
+        "marcador": {
+          "local": 23,
+          "visitante": 74
+        },
         "cambios": [
           {
             "campo": "hora",
@@ -1438,7 +1441,10 @@
         "nombre": "Ibaizabal Berdea",
         "escudo": "img/escudos/17081.png"
       },
-      "marcador": null
+      "marcador": {
+        "local": 74,
+        "visitante": 65
+      }
     },
     {
       "idMatch": "104116",
@@ -1455,7 +1461,10 @@
         "nombre": "REHABILITACIONES BILCONVER XXI",
         "escudo": "img/escudos/17080.jpg"
       },
-      "marcador": null
+      "marcador": {
+        "local": 71,
+        "visitante": 33
+      }
     },
     {
       "idMatch": "104117",
@@ -1472,7 +1481,10 @@
         "nombre": "BERRIO - OTXOA 15",
         "escudo": null
       },
-      "marcador": null
+      "marcador": {
+        "local": 72,
+        "visitante": 82
+      }
     },
     {
       "idMatch": "104118",
@@ -1489,7 +1501,10 @@
         "nombre": "Leioa SBT",
         "escudo": "img/escudos/17087.png"
       },
-      "marcador": null
+      "marcador": {
+        "local": 23,
+        "visitante": 74
+      }
     },
     {
       "idMatch": "104119",
@@ -2177,21 +2192,36 @@
       "id": "17087",
       "nombre": "Leioa SBT",
       "posicion": 1,
-      "jugados": 7,
-      "ganados": 7,
+      "jugados": 8,
+      "ganados": 8,
       "perdidos": 0,
       "empatados": 0,
-      "puntosFavor": 595,
-      "puntosContra": 242,
-      "puntos": 14,
+      "puntosFavor": 669,
+      "puntosContra": 265,
+      "puntos": 16,
       "noPresentados": 0,
       "esNuestro": true,
       "escudo": "img/escudos/17087.png"
     },
     {
+      "id": "17084",
+      "nombre": "TABIRAKO 2015 M",
+      "posicion": 2,
+      "jugados": 7,
+      "ganados": 6,
+      "perdidos": 1,
+      "empatados": 0,
+      "puntosFavor": 470,
+      "puntosContra": 390,
+      "puntos": 13,
+      "noPresentados": 0,
+      "esNuestro": false,
+      "escudo": "img/escudos/17084.jpg"
+    },
+    {
       "id": "17082",
       "nombre": "LOIOLA INDAUTXU 2015",
-      "posicion": 2,
+      "posicion": 3,
       "jugados": 7,
       "ganados": 5,
       "perdidos": 2,
@@ -2204,31 +2234,16 @@
       "escudo": "img/escudos/17082.png"
     },
     {
-      "id": "17084",
-      "nombre": "TABIRAKO 2015 M",
-      "posicion": 3,
-      "jugados": 6,
-      "ganados": 5,
-      "perdidos": 1,
-      "empatados": 0,
-      "puntosFavor": 399,
-      "puntosContra": 357,
-      "puntos": 11,
-      "noPresentados": 0,
-      "esNuestro": false,
-      "escudo": "img/escudos/17084.jpg"
-    },
-    {
       "id": "17079",
       "nombre": "BERRIO - OTXOA 15",
       "posicion": 4,
-      "jugados": 6,
-      "ganados": 3,
+      "jugados": 7,
+      "ganados": 4,
       "perdidos": 3,
       "empatados": 0,
-      "puntosFavor": 375,
-      "puntosContra": 394,
-      "puntos": 9,
+      "puntosFavor": 457,
+      "puntosContra": 466,
+      "puntos": 11,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": null
@@ -2237,13 +2252,13 @@
       "id": "17080",
       "nombre": "REHABILITACIONES BILCONVER XXI",
       "posicion": 5,
-      "jugados": 6,
+      "jugados": 7,
       "ganados": 3,
-      "perdidos": 3,
+      "perdidos": 4,
       "empatados": 0,
-      "puntosFavor": 385,
-      "puntosContra": 415,
-      "puntos": 9,
+      "puntosFavor": 418,
+      "puntosContra": 486,
+      "puntos": 10,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17080.jpg"
@@ -2252,13 +2267,13 @@
       "id": "17085",
       "nombre": "LA SALLE 2016",
       "posicion": 6,
-      "jugados": 6,
+      "jugados": 7,
       "ganados": 2,
-      "perdidos": 4,
+      "perdidos": 5,
       "empatados": 0,
-      "puntosFavor": 282,
-      "puntosContra": 356,
-      "puntos": 8,
+      "puntosFavor": 354,
+      "puntosContra": 438,
+      "puntos": 9,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17085.png"
@@ -2267,13 +2282,13 @@
       "id": "17081",
       "nombre": "Ibaizabal Berdea",
       "posicion": 7,
-      "jugados": 6,
+      "jugados": 7,
       "ganados": 2,
-      "perdidos": 4,
+      "perdidos": 5,
       "empatados": 0,
-      "puntosFavor": 268,
-      "puntosContra": 369,
-      "puntos": 8,
+      "puntosFavor": 333,
+      "puntosContra": 443,
+      "puntos": 9,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17081.png"
@@ -2282,13 +2297,13 @@
       "id": "17086",
       "nombre": "LA SALLE 2015",
       "posicion": 8,
-      "jugados": 6,
+      "jugados": 7,
       "ganados": 1,
-      "perdidos": 5,
+      "perdidos": 6,
       "empatados": 0,
-      "puntosFavor": 287,
-      "puntosContra": 344,
-      "puntos": 7,
+      "puntosFavor": 310,
+      "puntosContra": 418,
+      "puntos": 8,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17086.png"
@@ -2297,13 +2312,13 @@
       "id": "17083",
       "nombre": "SANTURTZI MINI MORADO MASC",
       "posicion": 9,
-      "jugados": 6,
-      "ganados": 0,
+      "jugados": 7,
+      "ganados": 1,
       "perdidos": 6,
       "empatados": 0,
-      "puntosFavor": 275,
-      "puntosContra": 436,
-      "puntos": 6,
+      "puntosFavor": 349,
+      "puntosContra": 501,
+      "puntos": 8,
       "noPresentados": 0,
       "esNuestro": false,
       "escudo": "img/escudos/17083.png"
